@@ -7,5 +7,6 @@ const ExpenseSchema=new mongoose.Schema({
     amount:{type:Number,required:true},
     date:{type:Date,default:Date.now},
 },{timestamps:true})
-
+// see
+//dd
 module.exports=mongoose.model("Expense",ExpenseSchema);
